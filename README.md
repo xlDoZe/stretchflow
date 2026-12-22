@@ -1,7 +1,5 @@
 # StretchFlow — Offline Stretching App
 
-**Live App (installable PWA):** **[https://xldoze.github.io/stretchflow/](https://xldoze.github.io/stretchflow/)**
-
 **StretchFlow** is a 100% offline stretching workout generator and guided hold timer built as a lightweight Progressive Web App (PWA). Zero external fonts, zero trackers, zero accounts—everything runs and stays locally on your device.
 
 ---
